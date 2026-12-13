@@ -1,0 +1,50 @@
+WeightliftingCoach feedback: curl, 20261129_164607_curl_1_swing_s07
+
+Coaching plan for your next set
+  What went well: 3 of 10 reps looked correct; steady tempo from rep to rep
+  Main focus: swinging the weight (9 of 10 reps)
+      What happened: the body or shoulder moved to get the weight up (momentum).
+      Why it matters: momentum takes the work away from the biceps and strains the lower back.
+      How to fix it:
+        - Lower the weight until you can lift it with the arm alone
+        - Stand tall, brace your stomach, knees soft
+        - Start each rep from a dead stop at the bottom
+      Techniques to try:
+        Think: "Body still, lift with the arm" / "Ribs down, stomach tight" / "Statue body, moving forearm"
+        Drill: Wall curls: back, head and elbows against a wall so the body cannot swing
+        Drill: Dead-stop curls: pause 1 second at the bottom of every rep
+        Setup: Feet hip-width apart, one foot slightly forward for balance
+        Setup: Squeeze your glutes during the set to lock the hips
+        Easier version: Seated curls on a bench with back support
+        Easier version: Use a lighter dumbbell, or curl one arm at a time
+  Also work on: partial range of motion (2 of 10 reps)
+      Fix: Straighten the arm fully at the bottom (without locking hard).
+        Think: "Full range: straighten, then curl high" / "All the way down, all the way up" / "Touch the bottom, squeeze the top"
+        Drill: Top squeeze: hold 1 second at the top of each rep
+        Setup: Use a mirror side-on to check the arm straightens at the bottom
+        Easier version: Lighter dumbbell, or a resistance band for full-range practice
+  Tempo: about 1.3 s up and 1.4 s down (target 2 s up, 3 s down): slow down the lowering (count it out loud).
+  Weight: lower it by about 10-20% (one dumbbell step) for the next set, because of swinging the weight. Go back up once the reps look clean.
+  Form checklist before your next set:
+      [ ] Stand tall, feet hip-width, knees soft, stomach braced
+      [ ] Elbows by your sides; only the forearms move
+      [ ] Full range: straight arm at the bottom, forearm vertical at the top
+      [ ] 2 seconds up, 3 seconds down
+  Stop if anything hurts (pain, not effort), and check with your physical therapist.
+
+Session
+  Range of motion (camera): 115 deg average; forearm tilt (accelerometer): 120 deg
+  Tempo: 2.7 s per rep, varying 8% rep to rep
+  Smoothness (gyroscope): -2.55 first half, -2.57 second half, steady
+
+Reps
+  Rep 1: CHECK  partial range of motion: Full range: straighten, then curl high
+  Rep 2: CHECK  swinging the weight: Body still, lift with the arm
+  Rep 3: CHECK  swinging the weight: Ribs down, stomach tight
+  Rep 4: CHECK  swinging the weight: Statue body, moving forearm
+  Rep 5: CHECK  swinging the weight: Body still, lift with the arm
+  Rep 6: CHECK  swinging the weight: Ribs down, stomach tight
+  Rep 7: OK  swinging the weight: Statue body, moving forearm
+  Rep 8: OK  swinging the weight: Body still, lift with the arm
+  Rep 9: CHECK  swinging the weight: Ribs down, stomach tight
+  Rep 10: OK  swinging the weight: Statue body, moving forearm

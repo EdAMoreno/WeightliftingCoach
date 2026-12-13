@@ -1,0 +1,55 @@
+WeightliftingCoach feedback: curl, 20261209_215657_curl_1
+
+Coaching plan for your next set
+  What went well: 7 of 16 reps looked correct
+  Main focus: elbow drifting forward (5 of 16 reps)
+      What happened: the elbow moved forward and up as the weight rose.
+      Why it matters: the shoulder takes over and the biceps does less.
+      How to fix it:
+        - Pin the elbow to your side, as if holding a towel under the arm
+        - Only the forearm moves; the upper arm stays vertical
+        - Stop the curl when the forearm is vertical, not at the shoulder
+      Techniques to try:
+        Think: "Elbow pinned to your side" / "Elbows glued to your ribs" / "Only the forearm moves"
+        Drill: Towel curls: hold a rolled towel between elbow and ribs; don't let it drop
+        Drill: Wall curls: elbows touching the wall behind you the whole set
+        Setup: Film yourself from the side (as for recording): the upper arm should stay vertical
+        Setup: Use a slightly lighter weight so the shoulder does not need to help
+        Easier version: Preacher-style curl with the upper arm resting on a bench back or your thigh (concentration curl)
+  Also work on: shaky movement (4 of 16 reps)
+      Fix: Lower the weight.
+        Think: "Lighter weight, steady arm" / "Smooth and steady"
+        Drill: Short holds at the hardest point with a light weight
+        Setup: Grip the weight firmly but not tightly
+        Easier version: Fewer reps per set, more sets
+  Tempo: about 1.1 s up and 1.5 s down (target 2 s up, 3 s down): slow down the lowering (count it out loud).
+  Weight: keep the same weight; if shaky movement shows up in more reps, lower it by one dumbbell step.
+  Form checklist before your next set:
+      [ ] Stand tall, feet hip-width, knees soft, stomach braced
+      [ ] Elbows by your sides; only the forearms move
+      [ ] Full range: straight arm at the bottom, forearm vertical at the top
+      [ ] 2 seconds up, 3 seconds down
+  Stop if anything hurts (pain, not effort), and check with your physical therapist.
+
+Session
+  Range of motion (camera): 132 deg average; forearm tilt (accelerometer): 79 deg
+  Tempo: 2.6 s per rep, varying 23% rep to rep
+  Smoothness (gyroscope): -2.39 first half, -2.49 second half, steady
+
+Reps
+  Rep 1: OK
+  Rep 2: OK
+  Rep 3: OK
+  Rep 4: OK
+  Rep 5: OK  shaky movement: Lighter weight, steady arm
+  Rep 6: OK  shaky movement: Smooth and steady
+  Rep 7: OK  shaky movement: Lighter weight, steady arm
+  Rep 8: CHECK
+  Rep 9: CHECK  swinging the weight: Body still, lift with the arm
+  Rep 10: CHECK  elbow drifting forward: Elbow pinned to your side
+  Rep 11: CHECK  elbow drifting forward: Elbows glued to your ribs
+  Rep 12: CHECK  elbow drifting forward: Only the forearm moves
+  Rep 13: CHECK  elbow drifting forward: Elbow pinned to your side
+  Rep 14: CHECK  swinging the weight: Ribs down, stomach tight
+  Rep 15: CHECK  partial range of motion: Full range: straighten, then curl high
+  Rep 16: CHECK  partial range of motion: All the way down, all the way up

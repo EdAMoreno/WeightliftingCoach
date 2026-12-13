@@ -1,0 +1,7 @@
+* text=auto
+*.mp4 binary
+*.task binary
+*.joblib binary
+*.pptx binary
+*.pdf binary
+*.zip binary

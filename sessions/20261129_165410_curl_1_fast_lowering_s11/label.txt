@@ -1,0 +1,4 @@
+exercise=curl
+person=1
+correct=0
+fault=fast_lowering

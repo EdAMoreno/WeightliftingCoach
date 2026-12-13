@@ -1,0 +1,4 @@
+exercise=arm_vw
+person=1
+correct=0
+fault=lean

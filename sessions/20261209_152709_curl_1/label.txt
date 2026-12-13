@@ -1,0 +1,2 @@
+exercise=curl
+person=1

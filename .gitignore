@@ -1,0 +1,15 @@
+# Personal recordings and files the scripts generate
+# Recordings: wrist-sensor data, pose angles and labels are kept, no video
+sessions/*
+!sessions/*/
+sessions/*/*
+!sessions/*/imu.csv
+!sessions/*/imu_raw.csv
+!sessions/*/label.txt
+!sessions/*/angles_both.csv
+dataset.csv
+results/
+stills/
+*.zip
+__pycache__/
+*.pyc

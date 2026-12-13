@@ -1,0 +1,52 @@
+WeightliftingCoach feedback: arm_vw, 20261129_202832_arm_vw_1_uneven_arms_s09
+
+Coaching plan for your next set
+  What went well: you completed the set; steady tempo from rep to rep
+  Main focus: uneven arms (12 of 13 reps)
+      What happened: one arm moved higher or earlier than the other.
+      Why it matters: the weaker side lets the stronger side do the work.
+      How to fix it:
+        - Move both arms at the same speed
+        - Check in a mirror that both hands are level
+        - Slow down so the weaker arm can keep up
+      Techniques to try:
+        Think: "Both arms together" / "Mirror the sides" / "Hands level all the way"
+        Drill: Single-arm practice on the weaker side, then both arms together
+        Drill: Hold a light stick or towel between the hands to keep them level
+        Setup: Face a mirror and watch both hands
+        Easier version: Slower tempo, smaller range
+  Also work on: small range of motion (2 of 13 reps)
+      Fix: Reach fully overhead into the V.
+        Think: "Full V up, full W down" / "Reach long, then squeeze back" / "Elbows to back pockets"
+        Drill: Pause at both ends: 2 seconds in the V and 2 seconds in the W
+        Setup: Face a mirror and check both ends of the movement
+        Easier version: Do one arm at a time to focus on range
+  Tempo: about 1.0 s up and 1.1 s down (target 2 s up, 2 s down): slow down the lowering (count it out loud).
+  Weight: keep the same weight.
+  Form checklist before your next set:
+      [ ] Stand tall, stomach braced, ribs down
+      [ ] Reach fully overhead into the V
+      [ ] Pull the elbows down and back into the W and squeeze the shoulder blades
+      [ ] Both arms move together and level
+      [ ] 2 seconds each way
+  Stop if anything hurts (pain, not effort), and check with your physical therapist.
+
+Session
+  Range of motion (camera): 88 deg average; forearm tilt (accelerometer): 34 deg
+  Tempo: 2.1 s per rep, varying 14% rep to rep
+  Smoothness (gyroscope): -2.53 first half, -2.27 second half, steady
+
+Reps
+  Rep 1: CHECK  uneven arms: Both arms together
+  Rep 2: CHECK  small range of motion: Full V up, full W down
+  Rep 3: CHECK  uneven arms: Mirror the sides
+  Rep 4: CHECK  uneven arms: Hands level all the way
+  Rep 5: CHECK  uneven arms: Both arms together
+  Rep 6: CHECK  uneven arms: Mirror the sides
+  Rep 7: CHECK  uneven arms: Hands level all the way
+  Rep 8: CHECK  uneven arms: Both arms together
+  Rep 9: CHECK  uneven arms: Mirror the sides
+  Rep 10: CHECK  uneven arms: Hands level all the way
+  Rep 11: CHECK  uneven arms: Both arms together
+  Rep 12: CHECK  uneven arms: Mirror the sides
+  Rep 13: CHECK  uneven arms: Hands level all the way

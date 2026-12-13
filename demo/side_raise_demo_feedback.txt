@@ -1,0 +1,53 @@
+WeightliftingCoach feedback: arm_abduction, 20261129_192101_arm_abduction_1_lean_s07
+
+Coaching plan for your next set
+  What went well: you completed the set; steady tempo from rep to rep
+  Main focus: leaning to the side (12 of 12 reps)
+      What happened: the body tilted away to help lift the arm.
+      Why it matters: leaning means the shoulder is not doing the work, and it loads the spine.
+      How to fix it:
+        - Stand tall with feet hip-width apart and brace your stomach
+        - Lift only as high as you can without tilting
+        - Use a lighter weight or none until the body stays still
+      Techniques to try:
+        Think: "Body upright, no tilting" / "Head stays over your hips" / "Tall spine, still trunk"
+        Drill: Wall-back raises: stand with back and head against a wall
+        Drill: Single-arm raises holding a sturdy support with the other hand
+        Setup: Feet hip-width, knees soft, stomach braced
+        Setup: Use a mirror: shoulders should stay level as the arm rises
+        Easier version: Seated raises on a chair, back upright
+        Easier version: Lighter weight, or no weight
+  Also work on: bending the elbow (12 of 12 reps)
+      Fix: Keep the arm long with a soft, fixed elbow.
+        Think: "Arm long, elbow fixed" / "Reach for the wall beside you" / "Long arm, soft elbow"
+        Drill: Slow raises with a very light weight, keeping the same elbow angle all the way
+        Setup: Lock in a slight bend at the start and keep exactly that bend
+        Easier version: Lighter weight, or a resistance band anchored under the foot
+  Tempo: about 0.7 s up and 0.7 s down (target 2 s up, 2 s down): slow down the lowering (count it out loud), lift more smoothly.
+  Weight: lower it by about 10-20% (one dumbbell step) for the next set, because of leaning to the side. Go back up once the reps look clean.
+  Form checklist before your next set:
+      [ ] Stand tall, shoulders down and back, long neck
+      [ ] Arm long with a soft, fixed elbow; thumb slightly up
+      [ ] Raise to shoulder height, not above
+      [ ] Body still: no leaning or shrugging
+      [ ] 2 seconds up, 2 seconds down
+  Stop if anything hurts (pain, not effort), and check with your physical therapist.
+
+Session
+  Range of motion (camera): 90 deg average; forearm tilt (accelerometer): 84 deg
+  Tempo: 1.4 s per rep, varying 9% rep to rep
+  Smoothness (gyroscope): -2.97 first half, -2.80 second half, steady
+
+Reps
+  Rep 1: CHECK  leaning to the side: Body upright, no tilting
+  Rep 2: CHECK  leaning to the side: Head stays over your hips
+  Rep 3: CHECK  leaning to the side: Tall spine, still trunk
+  Rep 4: CHECK  leaning to the side: Body upright, no tilting
+  Rep 5: CHECK  leaning to the side: Head stays over your hips
+  Rep 6: CHECK  leaning to the side: Tall spine, still trunk
+  Rep 7: CHECK  leaning to the side: Body upright, no tilting
+  Rep 8: CHECK  leaning to the side: Head stays over your hips
+  Rep 9: CHECK  leaning to the side: Tall spine, still trunk
+  Rep 10: CHECK  leaning to the side: Body upright, no tilting
+  Rep 11: CHECK  leaning to the side: Head stays over your hips
+  Rep 12: CHECK  leaning to the side: Tall spine, still trunk

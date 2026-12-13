@@ -1,0 +1,4 @@
+exercise=arm_abduction
+person=1
+correct=0
+fault=bent_elbow
